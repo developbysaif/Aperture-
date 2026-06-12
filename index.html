@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aperture — Read deeply, think clearly</title>
+  <meta name="description" content="Aperture is a focused reading and notes app that helps you read deeply, capture ideas, and revisit them with clarity.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="logo" aria-label="Aperture home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        Aperture
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-controls="primaryNav" aria-expanded="false">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav id="primaryNav" class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#philosophy">Philosophy</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact" class="nav-cta">Get started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">For readers who take notes</p>
+          <h1>Read deeply.<br>Think clearly.</h1>
+          <p class="hero-lead">
+            Aperture brings your books, articles, and notes into one calm
+            space — so the ideas you collect today are the ones you can
+            find again tomorrow.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Start reading free</a>
+            <a href="#features" class="btn btn-ghost">See how it works</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="page-stack">
+            <article class="page page-back"></article>
+            <article class="page page-mid"></article>
+            <article class="page page-front">
+              <div class="page-line page-line-title"></div>
+              <div class="page-line"></div>
+              <div class="page-line"></div>
+              <div class="page-line short"></div>
+              <div class="page-highlight"></div>
+              <div class="page-line"></div>
+              <div class="page-line short"></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features" id="features">
+      <div class="section-inner">
+        <h2>One space for every idea you find</h2>
+        <p class="section-lead">
+          Three simple tools, designed to work together quietly in the background
+          while you focus on the page in front of you.
+        </p>
+
+        <div class="card-grid">
+          <article class="card" tabindex="0">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4 5a2 2 0 0 1 2-2h5v18H6a2 2 0 0 1-2-2V5Z"/>
+                <path d="M11 3h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5"/>
+              </svg>
+            </div>
+            <h3>Open library</h3>
+            <p>
+              Drop in PDFs, articles, and ebooks. Aperture keeps your place,
+              your highlights, and your progress — all in one shelf.
+            </p>
+          </article>
+
+          <article class="card" tabindex="0">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3v4M12 17v4M3 12h4M17 12h4"/>
+                <circle cx="12" cy="12" r="5"/>
+              </svg>
+            </div>
+            <h3>Margin notes</h3>
+            <p>
+              Highlight a line, jot a thought beside it. Notes stay linked to
+              the exact passage that inspired them, forever.
+            </p>
+          </article>
+
+          <article class="card" tabindex="0">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 6h18M3 12h12M3 18h7"/>
+              </svg>
+            </div>
+            <h3>Living index</h3>
+            <p>
+              Every note you take builds a searchable index of your own
+              thinking — so old ideas surface exactly when you need them.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+    <section class="philosophy" id="philosophy">
+      <div class="section-inner philosophy-inner">
+        <div class="philosophy-copy">
+          <p class="eyebrow">Why we built this</p>
+          <h2>Reading is the easy part. Remembering is the work.</h2>
+          <p>
+            Most apps are built to keep you scrolling. Aperture is built to
+            help you stop — to slow down on a sentence worth re-reading, and
+            to keep that sentence close by when you need it months later.
+          </p>
+          <p>
+            No feeds. No notifications competing for your attention.
+            Just your library, your notes, and a quiet way back into them.
+          </p>
+        </div>
+
+        <dl class="stat-list">
+          <div class="stat">
+            <dt>Distraction-free</dt>
+            <dd>A single reading view, no sidebars fighting for attention.</dd>
+          </div>
+          <div class="stat">
+            <dt>Works offline</dt>
+            <dd>Your library and notes stay with you, connection or not.</dd>
+          </div>
+          <div class="stat">
+            <dt>Yours to keep</dt>
+            <dd>Export every note and highlight at any time, in plain text.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="section-inner about-inner">
+        <h2>Built by people who read for a living</h2>
+        <p>
+          Aperture started as a side project among researchers and writers
+          who were tired of losing good ideas in a pile of tabs and
+          half-finished PDFs. Every feature exists because someone on the
+          team needed it for their own reading — nothing more, nothing less.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT / CTA -->
+    <section class="cta" id="contact">
+      <div class="section-inner cta-inner">
+        <h2>Start your first shelf today</h2>
+        <p>Free for your first 50 notes. No card required.</p>
+        <form class="signup-form" id="signupForm" novalidate>
+          <label class="sr-only" for="email">Email address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+            autocomplete="email"
+          >
+          <button type="submit" class="btn btn-primary">Create account</button>
+        </form>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-inner footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span>Aperture</span>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#philosophy">Philosophy</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Get started</a></li>
+        </ul>
+      </nav>
+      <p class="footer-meta">&copy; 2026 Aperture. Built for readers.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
